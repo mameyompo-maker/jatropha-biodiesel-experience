@@ -1,0 +1,3 @@
+.nw{white-space:normal}
+img{object-fit:cover}
+.ph-map{display:grid;place-items:center;min-height:240px;background:#eee;border-radius:12px;color:#555}
